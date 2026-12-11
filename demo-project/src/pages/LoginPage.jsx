@@ -1,11 +1,12 @@
 import axios from 'axios'
 import React, { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 
 function LoginPage() {
 const [email,setEmail] = useState('')
 const [password,setPassword] = useState('')
 const [msg,setmsg] = useState('')
-
+let navigate    = useNavigate()
 const handleSubmit = async (e)=>{
   e.preventDefault()
   try{
@@ -13,7 +14,7 @@ const handleSubmit = async (e)=>{
                        .post('https://jsonplaceholder.typicode.com/users',{email:email,password:password})
     console.log(res)
     if(res.data.email === 'gayathri.a1804@gmail.com'){
-
+     navigate('/profile')
     }else{
 setmsg('your not registered')
     }
