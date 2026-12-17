@@ -194,7 +194,7 @@ show
 | --------- | ---------------------------------- |
 | Mount     | `useEffect(() => {}, [])`          |
 | Update    | `useEffect(() => {}, [state])`     |
-| Unmount   | `useEffect({return () => {}},[]` inside useEffect |
+| Unmount   | `useEffect({return () => {}},[]`   |  inside useEffect
 
 show 
 browser --> create---> mount
