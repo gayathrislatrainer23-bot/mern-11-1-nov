@@ -55,6 +55,27 @@ json.strify()  ---. OBJECT TO STRING
 obj=jason.parse(data)---> STRING TO  OBJECT 
 
 
+middleware
+1.Application-level
+   app.use()
+    logger()
+2. Route-level   
+   router.use()
+3. build in middleware
+     express.json()
+     express.path()
+     express.static()
+4.  third party middleware
+         jwt
+         cor
+         multer
+         <!-- helmet  -->
+         cookies -->
+
+ 5. Error        
+
+
+
 
 
  
