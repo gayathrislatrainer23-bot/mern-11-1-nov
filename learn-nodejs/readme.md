@@ -46,6 +46,15 @@ http status code
 404 -- not found
 500     server error
 
+<!-- 18/12/2026 -->
+json.strify()  ---. OBJECT TO STRING
+'{
+    name : ''
+    age  : ''
+}'
+obj=jason.parse(data)---> STRING TO  OBJECT 
+
+
 
 
  
