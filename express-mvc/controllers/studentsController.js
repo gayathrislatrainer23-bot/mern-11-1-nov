@@ -1,3 +1,4 @@
+import  Student  from '../models/studentModel.js'
 
 // get all students
 // console.log('controller')
@@ -10,8 +11,13 @@
 
 }
 
-export const  createStudent =  (req,res,next)=>{
+export const  createStudent =async  (req,res,next)=>{
 console.log(req.body)
+// const{name,age,course}=req.body
+
+const data=await Student.create(req.body)
+console.log(data)
+
 res.status(201).json({
     message: 'created successfully'
 })
