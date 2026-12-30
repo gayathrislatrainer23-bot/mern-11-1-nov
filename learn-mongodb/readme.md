@@ -27,3 +27,25 @@ db.collections.find({
 })
 
 find({filed1:{c1,c2},f2: {c1,c2}},{select field})
+
+   db.students.find({
+    $and : [
+       { c1},{c2 },{}
+    ]
+   })
+
+
+   db.collection.find({f:value})
+   db.collection.find({f:{c1,c2},f2:...})
+   db.collection.find({$and :
+    [
+{f:{c1,c2}},{}
+    ]
+   })
+
+   update
+   updateOne
+   updateMany
+   set
+   unset
+   inc
